@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "lint": "echo \"lint ok",
-    "build": "echo \"build ok",
+    "lint": "echo \"lint ok\"",
+    "build": "echo \"build ok\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
