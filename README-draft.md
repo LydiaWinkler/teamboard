@@ -8,7 +8,7 @@ TeamBoard ist ein minimales Kanban-Ticket-System. Teams können Aufgaben als Tic
 
 Jedes Ticket enthält:
 
-- **Titel** – kurze Bezeichnung der Aufgabe
+- **Titel** – kurze Bezeichnung der Aufgabe - Änderung für Übung 3.2. auf Main
 - **Beschreibung** – ergänzende Informationen zur Aufgabe
 - **Zuständiger** – die Person, die für die Aufgabe verantwortlich ist; kann zunächst nicht festgelegt sein
 - **Status** – aktuelle Spalte im Kanban-Board
