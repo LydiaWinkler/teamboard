@@ -4,9 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "lint": "echo \"lint ok\"",
-    "build": "echo \"build ok\"",
-    "start": "node src/index.js",
+    "start": "node src/discount.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -20,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/LydiaWinkler/teamboard/issues"
   },
-  "homepage": "https://github.com/LydiaWinkler/teamboard#readme"
+  "homepage": "https://github.com/LydiaWinkler/teamboard#readme",
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
 }
