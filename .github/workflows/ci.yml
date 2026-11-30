@@ -1,15 +1,15 @@
 name: CI
 on: 
-push:
-  branches: [ main ]
+  push:
+    branches: [ main ]
   pull_request:
-  Jobs:
+jobs:
   build:
-  runs-on: ubuntu-latest
-  steps:
-  - uses: actions/checkout@v7
-  - uses: actions/setup-node@7
-    with:
-      node-version: '24'
-      cache: 'npm'
-  - run: echo "Hier ist ein toller Text"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@7
+        with:
+          node-version: '24'
+          cache: 'npm'
+      - run: echo "Hier ist ein toller Text"
