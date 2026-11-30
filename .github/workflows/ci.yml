@@ -8,4 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: echo "Hier ist ein toller Text"
+      - run: npm run ci
+      - run: npm run lint
+      - run: npm run build

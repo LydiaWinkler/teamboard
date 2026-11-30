@@ -1,0 +1,23 @@
+{
+  "name": "teamboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo \"lint ok",
+    "build": "echo \"build ok",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LydiaWinkler/teamboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LydiaWinkler/teamboard/issues"
+  },
+  "homepage": "https://github.com/LydiaWinkler/teamboard#readme"
+}
