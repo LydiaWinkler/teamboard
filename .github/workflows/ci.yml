@@ -9,5 +9,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: npm ci
+        working-directory: backend
       - run: npm run lint
+        working-directory: backend
       - run: npm run build
+        working-directory: backend
