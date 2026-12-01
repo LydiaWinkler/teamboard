@@ -25,5 +25,6 @@ function greet(person: Person): string {
     return `Hello, ${person.name}!`;
 }
 
-greet(person1); // "Hello, Alice!"
-greet(person2);
+console.log(greet(person1)); // "Hello, Alice!"
+console.log(greet(person2)); // "Hello, Bob!"
+console.log(greet(person3)); // "Hello, Charlie!"
