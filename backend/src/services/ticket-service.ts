@@ -16,4 +16,12 @@ export class TicketService {
     ticket.status = order[nextIndex];
     return ticket;
   }
+
+  assign(id: string, assigne: string): Ticket | undefined {
+    const ticket = this.repository.findById(id);
+    if (!ticket) return undefined;  
+
+    ticket.assignee = assigne;
+    return ticket;
+  }
 }
