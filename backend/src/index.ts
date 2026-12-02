@@ -10,7 +10,7 @@ for (const ticket of sampleTickets) {
     ticketRepository.add(ticket);
 }
 
-console.log(ticketRepository.findById("2"));
+console.log(ticketRepository.findById("2") + " - " + ticketRepository.findById("2")?.status);
 // Output: Ticket object with id "2"
 
 
